@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cade meu Cupom?</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <img src="5632646.png" alt="">
+        <!-- // Esse paragrafo vai criar um input pro usuario inserir o valor total da compra -->
+        <h1 class="texto">E cadê meu Cupom?</h1>
+        <label for="valordacompra">Insira o valor total da sua compra:</label>
+        <input class="interacao" type="text" id="valordacompra" placeholder="Insira o valor em reais"> <br>
+
+        <!-- // Esse paragrafo vai deixar o usuario selecionar o mercado onde ele esta comprando -->
+        <label for="Seletor">Qual mercado você está comprando?</label>
+        <select name="Seletor" id="selecionarcupom" class="interacao">
+            <option value="Carrefour">Carrefour</option>
+            <option value="Walmart">Walmart</option>
+            <option value="Asun">Asun</option>
+            <option value="Rissul">Rissul</option>
+            <option value="Outro">Outro</option>
+        </select> <br>
+
+        <!-- Esse paragrafo vai deixar o usuario digita o cupom -->
+         <label for="cupom"> Insira aqui o seu cupom: </label>
+         <input class="interacao" type="text" placeholder="Insira o cupom exatamente como foi divulgado" id="cupom"> <br>
+
+         <button type="button" class="interacao" onclick="calculardesconto()">Calcular Desconto </button>
+
+         <p id="caixa"></p>
+         <h1 id="caixa2"></h1>
+
+    </div>
+</body>
+</html>
